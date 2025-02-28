@@ -1,4 +1,4 @@
-# Do and Keenan Project Proposal
+
 
 ##  App Overview
  The overview of the app is a web store that sells computer hardware and games from the page. We are having a login and profile page with order history and a list of games that the account has. The store would have people who play games and/or have any tech they need to buy.
